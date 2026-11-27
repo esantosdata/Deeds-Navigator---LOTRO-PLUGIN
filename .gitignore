@@ -1,0 +1,14 @@
+/cache/
+/dist/
+/installed/
+/companion-data/
+/logs/
+PluginData/
+__pycache__/
+*.plugindata
+*.log
+*.tmp
+*.pyc
+*.pdb
+*.exe
+*.zip

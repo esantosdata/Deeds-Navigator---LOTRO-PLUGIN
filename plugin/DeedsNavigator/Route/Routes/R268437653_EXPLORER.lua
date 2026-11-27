@@ -1,0 +1,25 @@
+-- Generiert von tools/build_routes.py aus LotroCompanion-Daten. Nicht von Hand aendern.
+DeedsNavigator.Routes.Register({
+    id = "R268437653_EXPLORER",
+    name = "Breeland - Erkundung",
+    name_en = "Bree-land - Exploration",
+    region = 1,
+    map = { id = 268437653, image = 1090552118, factor = 33.125, lon = -67.23773, lat = -14.84528, file = "DeedsNavigator/Route/Resources/Maps/268437653.jpg" },
+    points = {
+        { key = "1879071672_3", lon = -53.11131, lat = -23.97349, name = "Die Alte Grünwegfestung", deed = "Die Ruinen des Breelandes", name_en = "The Old Greenway Fort", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_1", lon = -47.98217, lat = -26.93233, name = "Bronwes Zierbau", deed = "Die Ruinen des Breelandes", name_en = "Bronwe's Folly", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_4", lon = -46.44911, lat = -26.732, name = "Lager der Schwarzwolds", deed = "Die Ruinen des Breelandes", name_en = "Blackwold's Roost", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_5", lon = -44.49609, lat = -26.65724, name = "Hauptquartier der Schwarzwolds", deed = "Die Ruinen des Breelandes", name_en = "Blackwold Headquarters", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_6", lon = -45.59977, lat = -29.57594, name = "Holzhang-Ruine", deed = "Die Ruinen des Breelandes", name_en = "Woodsedge Ruins", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_8", lon = -44.79768, lat = -31.01194, name = "Marschwasserfestung", deed = "Die Ruinen des Breelandes", name_en = "Marshwater Fort", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_9", lon = -44.03633, lat = -32.65292, name = "Bilwissloch-Ruine", deed = "Die Ruinen des Breelandes", name_en = "Goblinhole Ruins", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_7", lon = -48.67562, lat = -34.13074, name = "Feste Baranor", deed = "Die Ruinen des Breelandes", name_en = "Ost Baranor", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071672_10", lon = -51.58575, lat = -35.71253, name = "Südgang-Ruinen", deed = "Die Ruinen des Breelandes", name_en = "South-guard Ruins", deed_en = "The Ruins of Bree-land" },
+        { key = "1879071670_5", lon = -53.89893, lat = -35.54482, name = "Feste Gorthad", deed = "Die Hügelgräberhöhen", name_en = "Ost Gorthad", deed_en = "The Barrow-downs" },
+        { key = "1879071670_4", lon = -55.80656, lat = -33.84868, name = "Großes Hügelgrab", deed = "Die Hügelgräberhöhen", name_en = "The Great Barrow", deed_en = "The Barrow-downs" },
+        { key = "1879071670_3", lon = -53.8149, lat = -32.13923, name = "Der Totensitz", deed = "Die Hügelgräberhöhen", name_en = "The Dead Man's Perch", deed_en = "The Barrow-downs" },
+        { key = "1879071670_2", lon = -55.14052, lat = -32.09333, name = "Die Todesspitze", deed = "Die Hügelgräberhöhen", name_en = "The Dead Spire", deed_en = "The Barrow-downs" },
+        { key = "1879071670_1", lon = -56.07298, lat = -30.31855, name = "Nördliche Hügelgräber", deed = "Die Hügelgräberhöhen", name_en = "Northern Barrows", deed_en = "The Barrow-downs" },
+        { key = "1879071672_2", lon = -58.72681, lat = -27.75192, name = "Hügelgau-Ruinen", deed = "Die Ruinen des Breelandes", name_en = "Hillshire Ruins", deed_en = "The Ruins of Bree-land" },
+    },
+})

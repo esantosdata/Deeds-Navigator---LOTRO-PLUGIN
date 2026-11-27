@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<Plugin>
+  <Information>
+    <Name>DeedsNavigator</Name>
+    <Author>Hyperz</Author>
+    <Version>0.3.7</Version>
+    <Description>PT-BR / English deed catalogue, progress import and route guidance for LOTRO.</Description>
+  </Information>
+  <Package>DeedsNavigator.Route.Main</Package>
+  <Configuration Apartment="DeedsNavigator" />
+</Plugin>
